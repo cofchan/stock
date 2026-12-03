@@ -44,9 +44,24 @@ public class YahooFinanceClient {
     }
 
     public List<Point> history(String symbol, String range) {
-        String yahooRange = range.equalsIgnoreCase("1D") ? "1d" : range.equalsIgnoreCase("1Y") ? "1y" : "1mo";
-        String interval = range.equalsIgnoreCase("1D") ? "5m" : range.equalsIgnoreCase("1Y") ? "1wk" : "1d";
-        boolean intraday = range.equalsIgnoreCase("1D");
+        String normalizedRange = range == null ? "1M" : range.toUpperCase();
+        String yahooRange = switch (normalizedRange) {
+            case "1D" -> "1d";
+            case "1M" -> "1mo";
+            case "1Y" -> "1y";
+            case "2Y" -> "2y";
+            case "3Y" -> "3y";
+            case "5Y" -> "5y";
+            case "10Y" -> "10y";
+            default -> "1mo";
+        };
+        String interval = switch (normalizedRange) {
+            case "1D" -> "5m";
+            case "1M" -> "1d";
+            case "1Y" -> "1wk";
+            default -> "1mo";
+        };
+        boolean intraday = normalizedRange.equals("1D");
         JsonNode result = request(symbol, yahooRange, interval);
         JsonNode timestamps = result.path("timestamp");
         JsonNode closes = result.path("indicators").path("quote").path(0).path("close");
@@ -66,7 +81,7 @@ public class YahooFinanceClient {
     public List<Dividend> dividends(String symbol) {
         JsonNode events = request(symbol, "5y", "1d").path("events").path("dividends");
         List<Dividend> dividends = new ArrayList<>();
-        events.fields().forEachRemaining(entry -> {
+        events.properties().forEach(entry -> {
             JsonNode dividend = entry.getValue();
             String date = Instant.ofEpochSecond(dividend.path("date").asLong()).atZone(ZoneOffset.UTC).toLocalDate().toString();
             dividends.add(new Dividend(date, dividend.path("amount").asDouble()));

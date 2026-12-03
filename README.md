@@ -9,7 +9,7 @@ A lightweight HK and US stock market dashboard with a Vue 3 frontend and a Java 
 - Add stocks to or remove stocks from the watchlist directly in the UI; changes are saved in the browser.
 - Search for a stock by ticker/code or company name.
 - Display live quote data when Yahoo Finance is available.
-- Display price history for `1D`, `1M`, and `1Y` periods.
+- Display price history for `1D`, `1M`, `1Y`, `2Y`, `3Y`, `5Y`, and `10Y` periods.
 - Scale the graph to the highest and lowest prices in the selected period.
 - Hover over the graph to see the nearest price, currency, and date/time.
 - Display recent dividend events and an estimated annual yield.
@@ -134,7 +134,7 @@ All routes are served below `/api`.
 | `GET` | `/api/quotes?market=all` | Quotes filtered by `all`, `HK`, or `US`. |
 | `GET` | `/api/search?q=apple` | Searches Yahoo Finance for equity symbols and names. |
 | `GET` | `/api/quotes/{symbol}` | Current quote for a symbol. |
-| `GET` | `/api/quotes/{symbol}/history?range=1D` | Historical prices for `1D`, `1M`, or `1Y`. |
+| `GET` | `/api/quotes/{symbol}/history?range=1D` | Historical prices for `1D`, `1M`, `1Y`, `2Y`, `3Y`, `5Y`, or `10Y`. |
 | `GET` | `/api/quotes/{symbol}/dividends` | Dividend events for a symbol. |
 
 Example requests:
@@ -169,6 +169,10 @@ Keep the frontend range names and backend mapping consistent:
 | `1D` | `1d` | `5m` | Time of day |
 | `1M` | `1mo` | `1d` | Month and day |
 | `1Y` | `1y` | `1wk` | Month and day |
+| `2Y` | `2y` | `1mo` | Month and year |
+| `3Y` | `3y` | `1mo` | Month and year |
+| `5Y` | `5y` | `1mo` | Month and year |
+| `10Y` | `10y` | `1mo` | Month and year |
 
 ## Configuration
 
@@ -224,7 +228,7 @@ HTTP 429 means the provider has rate-limited requests. Wait before retrying. The
 
 ### The graph is empty
 
-Use the refresh button and verify the backend is running. Selecting `1D`, `1M`, or `1Y` reloads the corresponding history. If the provider returns no points, the backend attempts range-specific fallback history.
+Use the refresh button and verify the backend is running. Selecting a history range reloads the corresponding data. If the provider returns no points, the backend attempts range-specific fallback history.
 
 ## Production considerations
 

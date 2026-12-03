@@ -76,7 +76,8 @@ public class MarketDataService {
         try {
             List<YahooFinanceClient.Dividend> liveDividends = marketClient.dividends(symbol);
             double annualYield = quote.price() == 0 ? quote.dividendYield()
-                : liveDividends.stream().limit(4).mapToDouble(YahooFinanceClient.Dividend::amount).sum() / quote.price() * 100;
+                : liveDividends.stream().filter(java.util.Objects::nonNull).limit(4)
+                    .mapToDouble(dividend -> dividend.amount()).sum() / quote.price() * 100;
             return liveDividends.stream().map(d -> new Dividend(d.exDate(), "—", d.amount(), annualYield)).toList();
         } catch (RuntimeException ex) {
             return fallbackDividends(quote);
@@ -109,8 +110,9 @@ public class MarketDataService {
                     YahooFinanceClient.Snapshot snapshot = marketClient.snapshot(normalizedSymbol);
                     String market = normalizedSymbol.toUpperCase().endsWith(".HK") ? "HK" : "US";
                     String name = marketClient.search(normalizedSymbol).stream()
-                        .filter(result -> result.symbol().equalsIgnoreCase(normalizedSymbol))
-                        .map(YahooFinanceClient.SearchResult::name)
+                        .filter(result -> result != null && result.symbol().equalsIgnoreCase(normalizedSymbol))
+                        .map(result -> result != null ? result.name() : null)
+                        .filter(java.util.Objects::nonNull)
                         .findFirst()
                         .orElse(normalizedSymbol);
                     return new Quote(normalizedSymbol, name, market, snapshot.price(), snapshot.change(), snapshot.changePercent(), snapshot.currency(), 0);
@@ -122,14 +124,25 @@ public class MarketDataService {
     }
 
     private List<Point> fallbackHistory(Quote q, String range) {
-        int count = range.equalsIgnoreCase("1D") ? 12 : range.equalsIgnoreCase("1Y") ? 12 : 20;
+        String normalizedRange = range == null ? "1M" : range.toUpperCase();
+        int count = switch (normalizedRange) {
+            case "1D" -> 12;
+            case "1M" -> 20;
+            case "1Y" -> 12;
+            case "2Y" -> 24;
+            case "3Y" -> 36;
+            case "5Y" -> 60;
+            case "10Y" -> 120;
+            default -> 20;
+        };
         return java.util.stream.IntStream.range(0, count).mapToObj(i -> {
             double wave = Math.sin(i * 0.72) * q.price() * 0.025;
             double trend = (i - count / 2.0) * q.price() * 0.002;
-            if (range.equalsIgnoreCase("1D")) {
+            if (normalizedRange.equals("1D")) {
                 return new Point(java.time.LocalDateTime.now().minusMinutes((long) (count - i) * 30).toString(), Math.round((q.price() + wave + trend) * 100.0) / 100.0);
             }
-            return new Point(java.time.LocalDate.now().minusDays((long) (count - i) * (range.equalsIgnoreCase("1Y") ? 30 : 3)).toString(), Math.round((q.price() + wave + trend) * 100.0) / 100.0);
+            long intervalDays = normalizedRange.equals("1M") ? 3 : 30;
+            return new Point(java.time.LocalDate.now().minusDays((long) (count - i) * intervalDays).toString(), Math.round((q.price() + wave + trend) * 100.0) / 100.0);
         }).toList();
     }
 
