@@ -12,6 +12,7 @@ A lightweight HK and US stock market dashboard with a Vue 3 frontend and a Java 
 - Display price history for `1D`, `1M`, `1Y`, `2Y`, `3Y`, `5Y`, and `10Y` periods.
 - Scale the graph to the highest and lowest prices in the selected period.
 - Hover over the graph to see the nearest price, currency, and date/time.
+- Forecast US and Hong Kong equities over 1, 5, or 20 trading sessions and compare four models against a last-close baseline.
 - Display recent dividend events and an estimated annual yield.
 - Use representative fallback data when the external market provider is unavailable or rate-limits requests.
 
@@ -135,6 +136,7 @@ All routes are served below `/api`.
 | `GET` | `/api/search?q=apple` | Searches Yahoo Finance for equity symbols and names. |
 | `GET` | `/api/quotes/{symbol}` | Current quote for a symbol. |
 | `GET` | `/api/quotes/{symbol}/history?range=1D` | Historical prices for `1D`, `1M`, `1Y`, `2Y`, `3Y`, `5Y`, or `10Y`. |
+| `GET` | `/api/quotes/{symbol}/forecast?horizon=5` | Projected price, historical error range, and model comparison for 1, 5, or 20 trading sessions. |
 | `GET` | `/api/quotes/{symbol}/dividends` | Dividend events for a symbol. |
 
 Example requests:
@@ -159,6 +161,16 @@ When Yahoo Finance cannot be reached:
 - Empty history responses fall back to generated history for the selected range.
 
 External market data can be delayed, incomplete, or rate-limited. This integration is suitable for demonstration or development. Before production use, review Yahoo Finance terms, data licensing, caching limits, reliability requirements, and any required commercial market-data agreement.
+
+## Stock forecasts
+
+Select a stock in the watchlist or search results, then choose a horizon in the Stock forecast panel. Examples include `AAPL` and `0700.HK`.
+
+The API uses one year of Yahoo Finance daily adjusted closes and requires at least 190 usable observations. It excludes the current exchange-local date to avoid including an unfinished bar, so today's close first appears on the next local date. The projected adjusted-price change is applied to the latest included unadjusted close for display in the ticker's currency. The result is expressed in trading sessions. An exchange calendar is unnecessary because the app does not assign a target date. Provider failures and insufficient history show an unavailable state in the forecast panel.
+
+The candidates are last close, 60-session log-return drift, regularized AR(1) on log returns, and an equal-weight ensemble of drift and AR(1). For each horizon, the lowest root mean squared log-return error across 50 rolling origins wins, with last close taking ties. The app reports accuracy on 40 later rolling origins whose target dates follow the selection period. The historical error range applies the middle 80% of the winning model's holdout residuals to the forecast and expands to include the point estimate. It is an empirical range with no guaranteed future coverage. Errors for multi-session horizons can be correlated because their evaluation windows overlap.
+
+The forecasting engine uses Java 8-compatible APIs. Running the application still requires the existing Java 25 and Spring Boot stack.
 
 ## History range mapping
 

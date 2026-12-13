@@ -11,12 +11,16 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
+import java.time.Duration;
 import java.time.Instant;
+import java.time.LocalDate;
+import java.time.ZoneId;
 import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Component
@@ -78,6 +82,43 @@ public class YahooFinanceClient {
         return points;
     }
 
+    public record DailyHistory(String currency, List<Point> adjustedCloses, double lastClose) {}
+
+    public DailyHistory forecastHistory(String symbol) {
+        JsonNode result = request(symbol, "1y", "1d");
+        JsonNode meta = result.path("meta");
+        boolean hongKong = symbol.endsWith(".HK");
+        String timezone = hongKong ? "Asia/Hong_Kong" : "America/New_York";
+        if (!"EQUITY".equals(meta.path("instrumentType").asText())
+                || !timezone.equals(meta.path("exchangeTimezoneName").asText())) {
+            throw new IllegalArgumentException("Select a US or Hong Kong equity.");
+        }
+
+        ZoneId zone = ZoneId.of(timezone);
+        LocalDate today = LocalDate.now(zone);
+        JsonNode timestamps = result.path("timestamp");
+        JsonNode adjusted = result.path("indicators").path("adjclose").path(0).path("adjclose");
+        JsonNode closes = result.path("indicators").path("quote").path(0).path("close");
+        String currency = meta.path("currency").asText();
+        if (currency.isBlank()) throw new IllegalStateException("No market currency returned");
+        TreeMap<String, Double> adjustedByDate = new TreeMap<>();
+        double lastClose = 0;
+        for (int i = 0; i < timestamps.size(); i++) {
+            if (!timestamps.path(i).isIntegralNumber()) continue;
+            double price = adjusted.path(i).asDouble(0);
+            double close = closes.path(i).asDouble(0);
+            if (price <= 0 || close <= 0 || !Double.isFinite(price) || !Double.isFinite(close)) continue;
+            LocalDate date = Instant.ofEpochSecond(timestamps.path(i).asLong()).atZone(zone).toLocalDate();
+            if (!date.isBefore(today)) continue;
+            String key = date.toString();
+            if (adjustedByDate.isEmpty() || key.compareTo(adjustedByDate.lastKey()) >= 0) lastClose = close;
+            adjustedByDate.put(key, price);
+        }
+        List<Point> points = adjustedByDate.entrySet().stream()
+            .map(entry -> new Point(entry.getKey(), entry.getValue())).toList();
+        return new DailyHistory(currency, points, lastClose);
+    }
+
     public List<Dividend> dividends(String symbol) {
         JsonNode events = request(symbol, "5y", "1d").path("events").path("dividends");
         List<Dividend> dividends = new ArrayList<>();
@@ -117,12 +158,15 @@ public class YahooFinanceClient {
 
     private JsonNode request(String symbol, String range, String interval) {
         String cacheKey = symbol.toUpperCase() + "|" + range + "|" + interval;
+        Instant now = Instant.now();
         CachedResponse cached = responseCache.get(cacheKey);
-        if (cached != null && Instant.now().isBefore(cached.expiresAt())) return cached.value();
+        if (cached != null && now.isBefore(cached.expiresAt())) return cached.value();
+        responseCache.entrySet().removeIf(entry -> !now.isBefore(entry.getValue().expiresAt()));
 
         String encodedSymbol = URLEncoder.encode(symbol, StandardCharsets.UTF_8).replace("+", "%20");
         URI uri = URI.create("https://query1.finance.yahoo.com/v8/finance/chart/" + encodedSymbol + "?range=" + range + "&interval=" + interval + "&events=div%2Csplits");
-        HttpRequest request = HttpRequest.newBuilder(uri).header("User-Agent", "stock-dashboard/1.0").GET().build();
+        HttpRequest request = HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(8))
+            .header("User-Agent", "stock-dashboard/1.0").GET().build();
         try {
             HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
             if (response.statusCode() / 100 != 2) throw new IllegalStateException("Market provider returned HTTP " + response.statusCode());

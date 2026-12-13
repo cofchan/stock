@@ -1,0 +1,975 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 19 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4540 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 19 Tf 0.10 0.19 0.29 rg 48 770 Td (Comprehensive code review) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 742 Td (Executive assessment) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 727 Td (The backend is blocked on the mandated Java 8 baseline. Resolve market-data provenance and request-) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 712 Td (ordering defects before using this dashboard for operational decisions.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 693 Td (Findings summary) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 678 Td (17 findings. 0 critical, 5 high, 12 medium, 0 low, 0 informational. 14 confirmed defects and 3) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 663 Td (potential risks.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 644 Td (Methodology) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 629 Td (Read the working-tree source and manifests with line numbers, traced normal and failure paths,) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 614 Td (checked selected publisher documentation, ran offline Maven and a Vite production build, and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 599 Td (reproduced two UI defects with controlled fixtures. Effort estimates cover implementation and local) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 584 Td (verification and assume access to the approved stack. Existing AGENTS.md edits and report.md were) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 569 Td (excluded from modifications. report.md was not used as evidence.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 550 Td (Application architecture) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 535 Td (Vue ? relative REST API ? Spring controller ? market service ? synchronous Yahoo HTTPS client.) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 520 Td (Browser local storage holds watchlist state. No circular module dependency identified in this flow.) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 501 Td (Review coverage) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 479 Td (Backend) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 464 Td (Reviewed. All five Java files, Maven POM and application YAML. Traced controllers, exception) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 449 Td (handling, service, provider parsing, caching and fallback paths.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 430 Td (Frontend) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 415 Td (Reviewed. App.vue, main.js, style.css, index.html, Vite config, npm manifest and lockfile. Traced) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 400 Td (search, selection, refresh, storage and rendering.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 381 Td (Architecture) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 366 Td (Reviewed. Vue ? relative REST API ? Spring controller ? market service ? synchronous Yahoo HTTPS) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 351 Td (client. Browser local storage holds watchlist state. No circular module dependency identified in) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 336 Td (this flow.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 317 Td (Code Quality) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 302 Td (Reviewed. Exception handling, null and malformed inputs, duplicate conversion/enrichment,) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 287 Td (concurrency, naming, resource lifetime and regression coverage.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 268 Td (Security) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 253 Td (Reviewed with limits. Checked input boundaries, access controls, error disclosure, TLS client) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 238 Td (defaults, credentials, unsafe HTML rendering, dependency manifests and selected publisher) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 223 Td (advisories. No secret values copied. No comprehensive dependency scan, penetration testing or) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 208 Td (ingress inspection.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 189 Td (Performance) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 174 Td (Reviewed statically. Traced polling, outgoing call counts, blocking paths, cache lifetime and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 159 Td (concurrent misses. Load and heap measurements unexecuted.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 140 Td (Compatibility) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 125 Td (Reviewed with limits. Compared Java and Spring baseline with AGENTS.md. No Java 8, WebSphere 9 or) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 110 Td (AIX environment available for execution.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 1 of 19) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4341 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 770 Td (Reliability) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 755 Td (Reviewed with local fixtures. Traced failure handling, timeouts, freshness, time zones, races and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 740 Td (recovery. No live Yahoo integration, failover or production test.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 721 Td (IBM MQ and DB2) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 706 Td (Not present in reviewed application. No messaging, database or server-side write paths identified in) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 691 Td (application source or manifests. SQL, JDBC connections, JMS, transaction commits, rollbacks and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 676 Td (duplicate transaction handling do not apply to these paths.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 657 Td (Operations) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 642 Td (Reviewed with limits. Checked README deployment notes, application configuration and repository) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 627 Td (workflow inventory. No tracked workflow or production deployment configuration. External topology,) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 612 Td (security policy, entitlement and telemetry were unavailable.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 593 Td (Files reviewed) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 578 Td (AGENTS.md) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (README.md) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 548 Td (backend/pom.xml) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 533 Td (backend/src/main/java/com/stock/StockApplication.java) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 518 Td (backend/src/main/java/com/stock/api/ApiExceptionHandler.java) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 503 Td (backend/src/main/java/com/stock/api/MarketController.java) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 488 Td (backend/src/main/java/com/stock/service/MarketDataService.java) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 473 Td (backend/src/main/java/com/stock/service/YahooFinanceClient.java) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 458 Td (backend/src/main/resources/application.yml) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 443 Td (frontend/index.html) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (frontend/package-lock.json) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (frontend/package.json) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 398 Td (frontend/src/App.vue) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 383 Td (frontend/src/main.js) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 368 Td (frontend/src/style.css) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 353 Td (frontend/vite.config.js) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 334 Td (Test results) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 312 Td (Maven test lifecycle) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 297 Td (Passed, zero tests executed. mvn -o test on OpenJDK 25.0.5.1 succeeded using existing compiled) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 282 Td (classes. Surefire reported no tests to run.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 263 Td (Frontend production build) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 248 Td (Passed. npm run build with a temporary outDir on Node 22.22.1. Vite 5.4.21 transformed 11 modules.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 229 Td (Vue detail request ordering) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 214 Td (Defect reproduced. Node VM executed App.vue script with deferred fetch fixtures. A late AAPL) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 199 Td (response replaced the chart after MSFT was selected.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 180 Td (Vue overview HTTP failure) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 165 Td (Defect reproduced. Node VM supplied an HTTP error JSON fixture. Refresh rejected while loading) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 150 Td (remained true.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 131 Td (Target platform, browser, integration, load and security regression) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 116 Td (Unexecuted. No target runtime or live integration validation. Per-finding regression cases are) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 101 Td (proposed. No exploit reproduction performed.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 2 of 19) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3897 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 770 Td (Remediation priorities) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 755 Td (Resolve baseline and deployment scope first. Fix live-data integrity and request ordering, set) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 740 Td (provider deadlines, and upgrade Vite before any network-exposed development use. Add deterministic) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 725 Td (regression coverage for those changes.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 706 Td (Management decisions required) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 691 Td (Decide whether to fund enterprise platform alignment or authorize an exception for an isolated demo.) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 676 Td (Define authorized deployment exposure, data provenance requirements and provider entitlement.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 657 Td (Review limitations) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 642 Td (Static inspection, publisher-source checks and local build/fixture checks. Zero repository tests) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 627 Td (executed. Live provider behavior, deployed controls, AIX and WebSphere compatibility, and complete) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 612 Td (dependency advisory coverage remain unverified.) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 593 Td (Detailed findings) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 571 Td (CR-001 ∑ Backend cannot run on the mandated Java 8 baseline) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 549 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 534 Td (Compatibility) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 515 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 500 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 481 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 466 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 447 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 432 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 413 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 398 Td (Backend build and runtime) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 379 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 364 Td (backend/pom.xml) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 345 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 330 Td (16) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 296 Td (The POM targets Java 25. Spring Boot 4.0.10 itself requires Java 17 or later, and the source uses) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 281 Td (records and java.net.http.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 262 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 247 Td (POM lines 5ñ16, MarketDataService.java line 9 and YahooFinanceClient.java line 10.) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 232 Td (https://docs.spring.io/spring-boot/4.0/system-requirements.html) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 213 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 198 Td (The application was built for a standalone modern Spring Boot runtime.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 179 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 164 Td (Blocks deployment to the mandated Java 8 environment.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 145 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 130 Td (Changing the compiler target alone leaves framework and source incompatibilities.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 111 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 96 Td (Decide whether the dashboard is in scope for the enterprise baseline and document any approved) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 81 Td (exception.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 3 of 19) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3658 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 770 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 755 Td (If in scope, replace Java 9+ APIs and language constructs and package with approved Java 8 and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 740 Td (WebSphere components.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 721 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 706 Td (Large, multiple sprints) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 687 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 672 Td (Compile on Java 8 and exercise API contract, deployment and rollback on the approved WebSphere and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 657 Td (AIX stack.) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 638 Td (CR-002 ∑ Synthetic prices and dividends are returned as ordinary) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 620 Td (market data) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 598 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 583 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 564 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 549 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 530 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 515 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 496 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 481 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 462 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 447 Td (Market data service and dashboard) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 428 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (backend/src/main/java/com/stock/service/MarketDataService.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (65) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (Provider failures return generated history, representative prices and fixed payout dates through the) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 330 Td (ordinary response shape. The dashboard shows a fixed live/freshness indicator.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 296 Td (Service lines 65ñ102 and 126ñ155. App.vue line 180 displays a fixed live status. README.md lines) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 281 Td (151ñ158 document representative data.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 262 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 247 Td (The response contract carries no source, timestamp or fallback state.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 228 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 213 Td (Users can mistake simulated or stale figures for observed market data.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 194 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 179 Td (Monitoring and downstream clients cannot detect data degradation from these responses.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 160 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 145 Td (Make availability and provenance explicit and restrict synthetic data to demo mode.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 126 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 111 Td (Add backward-compatible provenance where feasible, and return a documented unavailable response when) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 96 Td (no trustworthy value exists.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 4 of 19) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3493 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 770 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 755 Td (Medium, 3ñ5 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 736 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 721 Td (Simulate 429, timeouts and malformed payloads and verify API and UI distinguish live, stale,) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 706 Td (unavailable and demo data.) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 687 Td (CR-003 ∑ Late responses can display another instrument's chart) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 665 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 650 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 616 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 582 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 563 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 548 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 529 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 514 Td (Vue quote detail) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (frontend/src/App.vue) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (115) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 427 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Concurrent selection or range changes can update the same detail state in reverse order.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 393 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 378 Td (A local deferred-fetch fixture selected AAPL then MSFT and verified the AAPL chart overwrote the) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (MSFT chart while MSFT remained selected.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Every pending response can mutate shared chart, dividend and loading state.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 295 Td (A user can read another instrument's history or dividends beneath the selected symbol.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (A stale request can also clear or prematurely end the current loading state.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 242 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Associate detail requests with the current symbol and range and apply only the current result.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 208 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Guard all state writes with a request generation and cancel superseded fetches where supported.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 174 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 159 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 140 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 125 Td (Resolve competing symbol, range, and refresh requests in both orders and assert chart, dividends and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 110 Td (errors match the current selection.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 5 of 19) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 3273 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-004 ∑ Provider calls lack explicit connection and request) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (deadlines) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Yahoo provider client) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (backend/src/main/java/com/stock/service/YahooFinanceClient.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (32) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (Synchronous network calls can occupy inbound request threads while an upstream connection or) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (response stalls.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (Client builder at line 32 and HTTP request builders and send calls at lines 95ñ97 and 125ñ127 set no) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (application-defined timeouts.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (Default HTTP client and request builders are used without a latency budget.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (A slow provider can render the dashboard unavailable across users.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Sequential fan-out compounds upstream latency and consumes request workers.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 277 Td (Define connect, request and end-to-end deadlines and preserve interruption handling.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (Configure HttpClient connectTimeout and per-request timeout, with bounded work and an observable) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 228 Td (degraded outcome.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 194 Td (Medium, 2ñ4 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (Use a controlled upstream that delays headers and bodies and confirm bounded latency, worker) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 145 Td (recovery and correct fallback state.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 6 of 19) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3372 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-005 ∑ Locked Vite release is affected by a network-exposed) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (development server advisory) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Security) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Potential risk) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Frontend development toolchain) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (frontend/package-lock.json) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (1063) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (Vite 5.4.21 falls within the publisher's affected range. The advisory requires explicit network) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (exposure and the repository config does not set a network host.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (Locked version at line 1063 and host configuration at frontend/vite.config.js line 6.) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (The lockfile pins an affected development dependency.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (If developers or CI explicitly expose the server, its execution environment can be compromised.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Impact depends on actual host flags and exposure. No exploit or runtime exposure was tested.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 277 Td (Upgrade Vite and its Vue plugin to a supported patched combination and verify development listeners) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 262 Td (stay private.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 243 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 228 Td (Refresh package and lockfile together after approval and verify installed dependency versions.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 194 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (Run a clean install, production build and normal development proxy smoke checks, and verify listener) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 145 Td (binding and advisory clearance.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 7 of 19) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 3262 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-006 ∑ Public-facing request work has no application-level) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (input bounds or throttling) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Security) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Potential risk) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Market API input and access controls) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (backend/src/main/java/com/stock/api/MarketController.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (22) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (The controller accepts unrestricted query and symbol strings and exposes provider-backed endpoints) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (without an application access or rate control layer.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (Controller lines 22ñ39 and POM lines 17ñ21. The provider uses a fixed HTTPS host and encodes inputs.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 409 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Demo endpoints rely on any surrounding infrastructure for ingress controls.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 375 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Shared provider quotas and service capacity may be exhausted if exposed.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 341 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Invalid or oversized values can trigger unnecessary outbound and parsing work.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 307 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Define exposure and authorization requirements and bound parameters and request rates.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 273 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Validate symbol and search length, allowlist supported ranges and markets, and apply an approved) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (ingress quota.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 224 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Medium, 3ñ5 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 190 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Verify invalid inputs avoid provider calls and confirm authorized traffic, quota responses and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (recovery at approved ingress.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 8 of 19) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 3031 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-007 ∑ Error responses expose internal exception messages) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Security) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Backend error responses) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/src/main/resources/application.yml) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (7) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Spring error configuration includes exception messages, and the controller advice returns raw) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (IllegalArgumentException text.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (application.yml line 7 and ApiExceptionHandler.java lines 11ñ13. No secret disclosure was observed.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 427 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 412 Td (User-facing errors use framework and exception text directly.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 393 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Internal details can be disclosed when an exception reaches an error response.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 359 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Unexpected input errors can also receive misleading 404 status through the broad advice.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 325 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Return stable public error codes and retain details only in approved redacted logs.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 291 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Disable default message inclusion and use scoped exceptions for 400 and 404 responses.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 257 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 242 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 223 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 208 Td (Assert malformed parameters and controlled exceptions produce correct status and sanitized) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 193 Td (responses.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 9 of 19) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 3235 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-008 ∑ Cache expiry does not evict entries or coalesce) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (concurrent misses) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Performance) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Yahoo response cache) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (backend/src/main/java/com/stock/service/YahooFinanceClient.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (118) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (Expired keys remain in the map until the same key is refreshed, and concurrent misses can initiate) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (duplicate network calls.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (ConcurrentHashMap at line 34, lookup at lines 119ñ121 and insertion at line 131. No size limit or) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (eviction path exists.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (Expiry only controls read eligibility and cache loading spans separate get and put operations.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (Sustained use across varied successful symbols can degrade service or trigger provider quotas.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Retained JSON trees grow with distinct successful keys and cold bursts duplicate work.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 277 Td (Use bounded size, real expiry and per-key request coalescing.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (Implement those controls using an approved cache component or bounded existing platform facility.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 224 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Medium, 3ñ5 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 190 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Exercise high key cardinality, expiry, same-key bursts and failed loads while measuring heap and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (outbound calls.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 10 of 19) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 3345 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-009 ∑ Request fan-out multiplies provider work and delay) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Performance) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Dashboard refresh and search) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/src/main/java/com/stock/service/MarketDataService.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (28) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Overview processes five indexes and seven default symbols serially. The UI fetches the watchlist) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (again and reloads the selected history and dividends every refresh. Search enriches results) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 465 Td (serially.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 446 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 431 Td (Service lines 28ñ51 and 105ñ118. App.vue lines 71ñ101 and 168ñ170.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 397 Td (Refresh and enrichment perform overlapping work across independently designed endpoints.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (Users wait longer during a provider slowdown and hit quotas sooner.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Cold requests accumulate network latency. Warm cache hits still involve extra browser and server) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 314 Td (work.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 295 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 280 Td (Reuse overview quotes, refresh selected details only when required and bound provider enrichment.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 261 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 246 Td (Fetch only saved symbols absent from the overview and eliminate unnecessary metadata lookups for) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 231 Td (history and dividend calls.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 212 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 197 Td (Medium, 3ñ5 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 178 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 163 Td (Count calls for cold and warm overview, custom watchlists and search and compare latency plus) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 148 Td (payload correctness.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 11 of 19) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 3144 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-010 ∑ Overview errors can leave the dashboard in a permanent) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (loading state) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Vue overview and persistence) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (frontend/src/App.vue) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (71) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (The overview path ignores HTTP status and has no catch/finally. A rejected fetch, non-overview JSON) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (or storage write error can exit before clearing loading.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (A local fixture returned a failed response with JSON and verified a rejected load and loading still) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (true. Storage write is unguarded at line 104.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (Loading and storage are treated as successful throughout the refresh flow.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (Users can lose access to their saved view or see an indefinite loading indicator.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 311 Td (Unhandled rejections can recur at each automatic refresh.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 277 Td (Validate the payload, retain the last valid view and clear loading in all outcomes.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (Use try/catch/finally, isolate local storage errors and validate persisted quote entries.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 224 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 190 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Test non-2xx, offline, bad JSON, malformed saved values, storage access failure and recovery.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 12 of 19) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 3081 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-011 ∑ An in-flight refresh can undo watchlist edits) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Vue watchlist refresh) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (frontend/src/App.vue) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (82) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Refresh snapshots saved entries before awaiting network requests, then overwrites current watchlist) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (state and persisted data.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (App.vue lines 82ñ94 and 109ñ113. The manual and timer refresh share the same entry point at lines) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 431 Td (170 and 184.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 397 Td (Membership and refreshed quote values use the same last-writer-wins state.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (A saved instrument may reappear after removal, or an added instrument may disappear.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Overlapping refreshes can overwrite recent state with older quote values.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 295 Td (Merge refresh data into current membership and replace only current request results.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (Keep watchlist symbols as authoritative membership and merge quote changes by symbol.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 242 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 208 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Add and remove symbols while a refresh is pending and confirm storage and UI remain consistent) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 178 Td (across reloads.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 13 of 19) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 3307 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-012 ∑ Yield combines static prices and an assumed payout) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (count) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Quote and dividend yield) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (backend/src/main/java/com/stock/service/MarketDataService.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (78) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (Known symbols use fallback quote prices for dividend yield. Taking four payouts without a date) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (window assumes a quarterly schedule, while live quote responses keep fallback yield.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (Service lines 74ñ90 and 105ñ107. App.vue line 193 displays quote yield and per-row yield together.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 409 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Yield logic uses inconsistent price sources and an implicit payment cadence.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 375 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Displayed yield can be materially inaccurate for monthly, semiannual or irregular payouts.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 341 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 326 Td (The quote and dividend endpoint can report conflicting yield for the same symbol.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 307 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Define a trailing-period yield using a consistent quote timestamp and explicit eligible dates.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 273 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Sort confirmed payouts by date, sum those in the chosen trailing window, and return unavailable when) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (the denominator or source is missing.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 224 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Medium, 2ñ4 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 190 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Cover monthly, quarterly, semiannual and special payments and a price materially different from the) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (fallback.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 14 of 19) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 3167 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-013 ∑ Price chart timestamps lose their time-zone context) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Chart date contract) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/src/main/java/com/stock/service/YahooFinanceClient.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (71) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Intraday UTC instants are serialized without a UTC offset and parsed as browser-local. Date-only) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (strings can display as the previous date in western time zones.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (Client lines 71ñ74 and App.vue lines 44ñ54. Fallback history also emits local timestamps at) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 431 Td (MarketDataService.java line 142.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 397 Td (Calendar dates and instants are transported as ambiguous strings.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (Users can misread the time and date of price movements.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Chart labels vary by viewer time zone and by live versus fallback source.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 295 Td (Define intraday instants and market dates separately.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (Serialize intraday instants with offsets and format calendar-only dates without time-zone) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 246 Td (conversion.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 212 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 178 Td (Assert labels across UTC, US and Hong Kong zones, including daylight-saving boundaries and market) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 163 Td (dates.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 15 of 19) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 3088 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-014 ∑ Non-US equities can be classified as US) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Provider market mapping) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/src/main/java/com/stock/service/YahooFinanceClient.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (102) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Provider equity results from any exchange are retained. Every exchange outside the Hong Kong string) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (checks is mapped to US.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (YahooFinanceClient.java lines 102ñ107. MarketDataService.java lines 110ñ121 infer US from the) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 431 Td (absence of a Hong Kong suffix.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 397 Td (Market classification treats US as the default.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (Market tabs can show securities belonging to other countries under United States.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Search and quote resolution can disagree with market and currency expectations.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 295 Td (Map approved exchange IDs explicitly and handle unsupported instruments consistently.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (Share a classifier for search and direct symbol resolution and avoid defaulting unknown currency to) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 246 Td (USD.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 212 Td (Small, 1ñ2 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 178 Td (Test HK, US, UK, Japan, missing exchange and unknown symbol fixtures.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 16 of 19) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 38 0 R >>
+endobj
+38 0 obj
+<< /Length 3169 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-015 ∑ Production serving and API routing are undefined in the) Tj ET
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 752 Td (repository) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 730 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 715 Td (Architecture) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 696 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 681 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 662 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 647 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 628 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 613 Td (Potential risk) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 594 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 579 Td (Production frontend delivery) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 560 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 545 Td (frontend/vite.config.js) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 526 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 511 Td (6) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 492 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 477 Td (The Vue application uses relative API paths and the checked-in proxy lives under Vite development) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 462 Td (server configuration.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 443 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 428 Td (App.vue line 73, vite.config.js line 6, and README.md lines 233ñ243 describe a demo. No deployment) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 413 Td (topology is supplied.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 394 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 379 Td (Local development routing supplies the implicit same-origin contract.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 360 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 345 Td (A production build served on its own can load assets while failing every API request.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 326 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 311 Td (The deployment requires an external reverse proxy or equivalent same-origin routing.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 292 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 277 Td (Agree the hosting design and verify the same-origin API contract in smoke tests.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 258 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 243 Td (Document and version an approved deployment configuration under the applicable change process.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 224 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 209 Td (Medium, 2ñ4 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 190 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 175 Td (Deploy built assets in preproduction and test every API route, HTTPS termination and failure) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 160 Td (responses.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 17 of 19) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 40 0 R >>
+endobj
+40 0 obj
+<< /Length 3153 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-016 ∑ No automated regression suite is present) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Code Quality) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Backend and frontend verification) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/pom.xml) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (21) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Maven configures a test starter with no test source, and the frontend package defines no test) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (command.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (mvn -o test reported no sources and no tests. frontend/package.json line 6 contains dev, build and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 431 Td (preview only.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 397 Td (The repository has build checks without committed behavioral tests.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 363 Td (Regressions in data quality and availability can pass a build unnoticed.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 329 Td (Changes to API contracts, provider handling and view state lack repeatable protection.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 295 Td (Establish a small regression suite using approved tools and deterministic provider fixtures.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (Add API contract, fallback, date and concurrency cases plus browser or component checks for request) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 246 Td (ordering.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 212 Td (Medium, 3ñ5 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 178 Td (Require normal and degraded response, timeout, ordering and watchlist persistence cases to execute) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 163 Td (in the approved pipeline.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 18 of 19) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 42 0 R >>
+endobj
+42 0 obj
+<< /Length 3151 >>
+stream
+0.16 0.34 0.43 RG 48 797 m 547 797 l S
+BT /F2 13 Tf 0.10 0.19 0.29 rg 48 770 Td (CR-017 ∑ Provider degradation is invisible in service telemetry) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 748 Td (Category) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 733 Td (Reliability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 714 Td (Severity) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 699 Td (Medium) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 680 Td (Confidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 665 Td (High) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 646 Td (Finding status) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 631 Td (Confirmed defect) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 612 Td (Affected component) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 597 Td (Backend observability) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 578 Td (Source file) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 563 Td (backend/src/main/java/com/stock/service/MarketDataService.java) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 544 Td (Source line) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 529 Td (87) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 510 Td (Technical description) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 495 Td (Repeated RuntimeException catches substitute data without recording an upstream failure or marking) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 480 Td (the response. Health exposure properties are set but the POM has no actuator starter.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 461 Td (Supporting evidence) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 446 Td (Service lines 48ñ58, 65ñ102 and 105ñ122, application.yml lines 8ñ12 and POM lines 17ñ22.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 427 Td (Root cause) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 412 Td (Fallback conversion is silent and health exposure lacks an implementing dependency.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 393 Td (Business impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 378 Td (Operators can continue to see a responsive dashboard during a sustained data outage.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 359 Td (Technical impact) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 344 Td (Incident detection, quota diagnosis and differentiation of provider failures are limited.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 325 Td (Recommended remediation) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 310 Td (Record structured, redacted outcomes and define liveness and data freshness indicators.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 291 Td (Proposed code change) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 276 Td (Instrument success, timeout, rate-limit and fallback counts using approved logging and health) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 261 Td (facilities.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 242 Td (Estimated effort) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 227 Td (Medium, 2ñ4 days) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.29 rg 48 208 Td (Regression testing) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.29 rg 48 193 Td (Inject provider failures and verify alerts, structured logs, health semantics and redaction.) Tj ET
+BT /F1 9 Tf 0.25 0.34 0.43 rg 48 35 Td (Stock Market Dashboard | Comprehensive code review | Page 19 of 19) Tj ET
+endstream
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000246 00000 n 
+0000000343 00000 n 
+0000000445 00000 n 
+0000000581 00000 n 
+0000005173 00000 n 
+0000005309 00000 n 
+0000009702 00000 n 
+0000009839 00000 n 
+0000013789 00000 n 
+0000013927 00000 n 
+0000017638 00000 n 
+0000017776 00000 n 
+0000021322 00000 n 
+0000021460 00000 n 
+0000024786 00000 n 
+0000024924 00000 n 
+0000028349 00000 n 
+0000028487 00000 n 
+0000031802 00000 n 
+0000031940 00000 n 
+0000035024 00000 n 
+0000035162 00000 n 
+0000038450 00000 n 
+0000038588 00000 n 
+0000041986 00000 n 
+0000042124 00000 n 
+0000045321 00000 n 
+0000045459 00000 n 
+0000048593 00000 n 
+0000048731 00000 n 
+0000052091 00000 n 
+0000052229 00000 n 
+0000055449 00000 n 
+0000055587 00000 n 
+0000058728 00000 n 
+0000058866 00000 n 
+0000062088 00000 n 
+0000062226 00000 n 
+0000065432 00000 n 
+0000065570 00000 n 
+trailer
+<< /Size 43 /Root 1 0 R >>
+startxref
+68774
+%%EOF
